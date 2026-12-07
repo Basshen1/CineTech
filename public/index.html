@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131614">
+  <title>CineTech — Movie reviews</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Cine<span>Tech</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#">Explore</a>
+      <button id="admin-link" class="quiet" hidden>Admin</button>
+      <button id="account-link">Sign in</button>
+    </nav>
+  </header>
+  <main id="main"></main>
+  <footer>CineTech <span>ITEC 4020</span></footer>
+  <dialog id="account" aria-labelledby="account-title"><div id="account-content"></div></dialog>
+  <template id="catalog">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Find your<br>next watch<span>.</span></h1>
+        <p>Explore movies, read reviews, and ask what viewers thought before you press play.</p>
+        <form id="search" class="search"><label class="visually-hidden" for="query">Search movies</label>
+          <input type="search" id="query" placeholder="Search by title, year, or genre"><button>Search</button>
+        </form>
+      </div>
+      <div class="reel" aria-hidden="true"></div>
+    </section>
+    <section class="catalog">
+      <div class="section-title"><h2>Explore movies</h2><span id="catalog-count"></span></div>
+      <div id="movies" class="cards"></div>
+    </section>
+  </template>
+</body>
+</html>

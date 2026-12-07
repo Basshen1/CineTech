@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6-luna",
+  "dataset": "User-supplied cases",
+  "attempts": 70,
+  "completed": 70,
+  "provider_or_input_errors": 0,
+  "avgMs": 656,
+  "inputTokens": 10535,
+  "outputTokens": 2055,
+  "estimatedUsdPer100Completed": 0.002972857142857143,
+  "tp": 20,
+  "tn": 50,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1
+}
