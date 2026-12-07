@@ -1,0 +1,502 @@
+[
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The film is a technical marvel, and even without the spectacular sinking, the story is engaging.",
+    "reviewer": "Marty Mapes",
+    "source_review_id": "5048",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The special effects, while not as flawless as some would have you believe, are extremely impressive.",
+    "reviewer": "Stephen Rowley",
+    "source_review_id": "5050",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The characters are familiar from hundreds of other pictures, but at least Cameron has an eye for what sort of characters work.",
+    "reviewer": "Alex Bryson",
+    "source_review_id": "5051",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Finally, the icing on the 'great things' cake are the special effects.",
+    "reviewer": "David Wilcock",
+    "source_review_id": "5052",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Cameron's writing is inane duirng much of the romance, and you get the feeling this shoudn't work as a movie, despite a winning story.",
+    "reviewer": "Sridhar Prasad",
+    "source_review_id": "5053",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The sinking itself will delight fans of action films.",
+    "reviewer": "Michael Redman",
+    "source_review_id": "5056",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "All in all TITANIC is a good romance with superior, believable effects for the most part.",
+    "reviewer": "David Sunga",
+    "source_review_id": "5058",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "This may be the year's most effective and consistently entertaining love story.",
+    "reviewer": "Scott Renshaw",
+    "source_review_id": "5059",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "You also have a wonderful romance that is the first truly moving pure love story since \"Frankie and Johnny\".",
+    "reviewer": "Jason Wallis",
+    "source_review_id": "5060",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "DiCaprio, despite a very youthful appearance, manages to deliver a solid performance but much of Titanic's success must be attributed to Kate Winslet.",
+    "reviewer": "Fred M.",
+    "source_review_id": "5062",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Several moments of bad dialogue and some effects that you can tell are effects.",
+    "reviewer": "Rob Strong",
+    "source_review_id": "5063",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "In any case, a most significant and entertaining film.",
+    "reviewer": "Ben Hoffman",
+    "source_review_id": "5065",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "It is not often that an actor can flesh out a cardboard character and make it vibrant and compelling.",
+    "reviewer": "Jerry Bosch",
+    "source_review_id": "5067",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "With a budget exceeding $200 million, this is a love story of shakespearean proportions in disguise.",
+    "reviewer": "Critic credited in source dataset",
+    "source_review_id": "5069",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "It's the fastest-moving three hours you're likely to spend in a movie theater, and some of the best.",
+    "reviewer": "Serdar Yegulalp",
+    "source_review_id": "5072",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The story is dramatic, and the special effects are convincing.",
+    "reviewer": "Brian Koller",
+    "source_review_id": "5073",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "It's just that there aren't enough to make the romance really work.",
+    "reviewer": "Duncan Stevens",
+    "source_review_id": "5074",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "In all, James Cameron's TITANIC is a good blend of love story, history, and action.",
+    "reviewer": "Brian Takeshita",
+    "source_review_id": "5077",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Cameron's trump card was to make \"Titanic\" first and foremost a love story.",
+    "reviewer": "David N.",
+    "source_review_id": "5080",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "At its worst, the movie is flawed in the screenwriting department, and presents numerous cliches and particularly bad acting.",
+    "reviewer": "Jerry Saravia",
+    "source_review_id": "5081",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Certainly these were some of the best effects Hollywood has witnessed, but the true splendor comes in the storyline.",
+    "reviewer": "Chris Webb",
+    "source_review_id": "5083",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "I think that understates the importance of the romance, as I found it far more enjoyable than an hour of watching people die.",
+    "reviewer": "Rory Mackay",
+    "source_review_id": "5084",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Their tale is engaging and is a terrific, all-around, old-fashioned love story.",
+    "reviewer": "Homer Yen",
+    "source_review_id": "5085",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "And even the best effects don't really have much in the way of visual artistry.",
+    "reviewer": "Chris Loar",
+    "source_review_id": "5086",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Dicaprio doesn't disappoint me in this one, giving a subtly good performance, portraying the lower class well.",
+    "reviewer": "James Brundage",
+    "source_review_id": "5088",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "TITANIC is a romance, an adventure, and a thriller all rolled into one.",
+    "reviewer": "James Berardinelli",
+    "source_review_id": "5090",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Maybe not the best movie of all time in my books, although I would have to say it comes pretty darn close.",
+    "reviewer": "Joe Chamberlain",
+    "source_review_id": "5092",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Like any great film, its various components and ideas stay with you long after you've left the theater.",
+    "reviewer": "Thomas Glebe",
+    "source_review_id": "5093",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The film would be nothing, however, if it didn't have a story one could care about, and in this department Cameron does not disappoint.",
+    "reviewer": "Nigel Bridgeman",
+    "source_review_id": "5094",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The two meet under interesting circumstances, and the love story begins.",
+    "reviewer": "Ronald Epstein",
+    "source_review_id": "5095",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "This film fails in absolutely nothing: the love story is one of the most moving I have ever experienced.",
+    "reviewer": "Nathaniel R.",
+    "source_review_id": "5096",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "In retelling the ship's sinking, TITANIC is a compelling disaster flick, partly because the ship sinks so slowly.",
+    "reviewer": "Kristian Lin",
+    "source_review_id": "5097",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Everyone understands the power of love and the threat to our beautiful couple is likewise imaginable - a sinking ship.",
+    "reviewer": "Alex Ioshpe",
+    "source_review_id": "5098",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "TITANIC's technical effects are the most impressive of any film this year.",
+    "reviewer": "Boyd Petrie",
+    "source_review_id": "5099",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "This is by far the best onscreen romance - and maybe offscreen - I've ever known.",
+    "reviewer": "E. Benjamin",
+    "source_review_id": "5103",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Part of the magical chemistry behind this story is the acting, and for this movie its extremely good acting from the whole cast.",
+    "reviewer": "Matt Petras",
+    "source_review_id": "5104",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Several moments get close to good movie-making in his \"Titanic\".",
+    "reviewer": "Philippe de",
+    "source_review_id": "5106",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Titanic is the best movie I've ever seen.",
+    "reviewer": "Jeff Walters",
+    "source_review_id": "5107",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "James Cameron's newest movie is a landmark in storytelling, emotion, and special effects.",
+    "reviewer": "Jason Bacon",
+    "source_review_id": "5108",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Of course, the most interesting character is the ship itself.",
+    "reviewer": "Curtis Edmonds",
+    "source_review_id": "5109",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The computerized visual effects are brilliant and are the best to date in any film using them.",
+    "reviewer": "Walter Frith",
+    "source_review_id": "5110",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "At least, the money spent for visual effects went to some good usage.",
+    "reviewer": "Dennis Schwartz",
+    "source_review_id": "5112",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Titanic is not a great film, but it is a profoundly powerful and moving one.",
+    "reviewer": "Ruediger Landmann",
+    "source_review_id": "5113",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The story's actually excellent, working flawlessly with the special effects.",
+    "reviewer": "Ted Prigge",
+    "source_review_id": "5114",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The love story between Winslet and DiCarpio is primary, and many of these subsidiary ideas can be interpreted through it.",
+    "reviewer": "Cheng-Jih Chen",
+    "source_review_id": "5115",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "Only the daytime shots of the ship betrayed the special effects, at night, the shots were spectacular.",
+    "reviewer": "Jeremiah Rickert",
+    "source_review_id": "5116",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "I strongly recommend TITANIC to all movie lovers.",
+    "reviewer": "Clay Homerton",
+    "source_review_id": "5118",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "The acting for the most part was good.",
+    "reviewer": "George Jung",
+    "source_review_id": "5119",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "In the meantime, we get to see some of the most beautiful cinematography that I have seen in 10 years.",
+    "reviewer": "Brandon Stahl",
+    "source_review_id": "5120",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  },
+  {
+    "movie": "Titanic",
+    "year": 1997,
+    "review": "With all the special-effects and great action surrounding the film, audiences will definitely feel that TITANIC is close to the ultimate tragedy love-story.",
+    "reviewer": "Choo Eng",
+    "source_review_id": "5121",
+    "source": "https://doi.org/10.5281/zenodo.14203180",
+    "source_license": "CC BY 4.0 as listed by Zenodo",
+    "source_transformation": "Short excerpt, whitespace normalized"
+  }
+]
