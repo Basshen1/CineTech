@@ -147,7 +147,8 @@ async function renderCatalog() {
         const art = el('div', undefined, 'card-art tone-' + index % 6);
         art.append(el('h3', movie.title));
         const copy = el('div', undefined, 'card-copy');
-        const summary = movie.review_count ? '★ ' + movie.average + ' · ' + movie.review_count + ' reviews' : 'No reviews yet';
+        const rating = movie.average === null ? '' : '★ ' + movie.average + ' · ';
+        const summary = movie.review_count ? rating + movie.review_count + ' reviews' : 'No reviews yet';
         copy.append(el('small', movie.year + ' · ' + movie.genre), el('p', movie.description),
           el('strong', summary, 'rating'));
         if (movie.demo_count) copy.append(el('small', movie.demo_count + ' demo reviews'));
@@ -170,8 +171,14 @@ function reviewList(reviews, panel) {
     const row = el('article', undefined, 'review');
     row.id = 'review-' + review.id;
     const meta = el('div', undefined, 'review-meta');
-    meta.append(el('strong', review.demo ? 'Demo review' : review.username), el('span', '★ ' + review.rating, 'rating'));
+    meta.append(el('strong', review.demo ? 'Demo review' : review.username));
+    if (review.rating !== null) meta.append(el('span', '★ ' + review.rating, 'rating'));
     row.append(meta, el('p', review.body));
+    if (review.source) {
+      const attribution = el('small', 'Critic review excerpt · ');
+      attribution.append(link('Movie Reviews Dataset', review.source));
+      row.append(attribution);
+    }
     panel.append(row);
   }
   if (shown < reviews.length) panel.append(button('Show more reviews', () => {
@@ -200,10 +207,11 @@ function evidence(result, output, state) {
     const list = el('ul');
     for (const match of matches) {
       const row = el('li', '“' + match.quote + '” ');
-      const source = match.demo ? ' · Demo review' : '';
+      const index = state.reviews.findIndex(review => review.id === match.id);
+      const excerpt = Boolean(state.reviews[index]?.source);
+      const source = excerpt ? ' · Critic excerpt' : match.demo ? ' · Demo review' : '';
       row.append(el('small', stanceNames[match.stance] + source + ' '));
-      row.append(button('Read full review', () => {
-        const index = state.reviews.findIndex(review => review.id === match.id);
+      row.append(button(excerpt ? 'Read excerpt' : 'Read full review', () => {
         const panel = main.querySelector('#reviews-list');
         if (index < 0 || !panel) {
           output.querySelector('.review-link-status').textContent = 'Refresh the movie page to load the latest reviews.';
